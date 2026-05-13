@@ -1,0 +1,33 @@
+
+
+.weatherDisplay {
+  padding: 5px;
+  margin: 30px;
+  border: 2px solid black;
+  background-color: darkgray;
+  font-size: 25px;
+}
+
+.formBox {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+#weatherBox {
+  display: flex;
+  justify-content: center;
+  margin: 30px;
+}
+
+#submitBtn {
+  margin: 25px;
+  height: 50px;
+  width: 90px;
+  border-radius: 15px;
+}
+
+#locationBox {
+  height: 40px;
+  width: 290px;
+}
