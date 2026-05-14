@@ -8,6 +8,7 @@ const weatherBox = document.querySelector('.weatherBox');
 const weatherDisplay = document.querySelector('.weatherDisplay');
 var displayConditions = document.createElement('div');
 
+
 submitBtn.addEventListener('click', event => {
   event.preventDefault();
   const userLocation = document.querySelector('#locationBox').value.trim();
@@ -15,6 +16,7 @@ submitBtn.addEventListener('click', event => {
   console.log(getLocation);
   getUserWeather(getLocation);
 });
+
 
 
 async function getUserWeather(location) {
