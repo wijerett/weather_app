@@ -16,11 +16,6 @@ export default {
     path: path.resolve(import.meta.dirname, "dist"),
     clean: true,
   },
-  devServer: {
-    static: [
-      { directory: path.resolve(__dirname, 'dist') },
-    ]
-  },
   plugins: [
     new HtmlWebpackPlugin({
       template: "./src/index.html",
@@ -38,6 +33,10 @@ export default {
         include: [
           path.resolve(__dirname, 'node_modules/@meteocons/svg/flat')
         ],
+      },
+      {
+        test: /\.(png|svg|jpg|jpeg|gif)$/i,
+        type: "asset/resource",
       },
     ],
   },
